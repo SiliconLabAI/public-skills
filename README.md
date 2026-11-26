@@ -12,15 +12,18 @@ Turn a short script into a finished vertical UGC talking-head video ad. Research
 
 ## Installation
 
-Install both skills:
 ```bash
+
 npx skills add SiliconLabAI/public-skills
+
 ```
 
-Or install one at a time
+Or install individually:
 
 ```bash
+
 npx skills add SiliconLabAI/public-skills --skill static-ads
 npx skills add SiliconLabAI/public-skills --skill ugc-video
 
 ```
+
