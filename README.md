@@ -1,30 +1,26 @@
 # SiliconLabAI Public Skills
 
-A collection of high-performance AI agent skills for creative and marketing automation. These skills are designed to be used with the `skills` CLI and AI agents like Manus.
+A collection of high-performance AI agent skills for creative and marketing automation.
 
 ## Available Skills
 
-### 🚀 [Static Ads Generator](./static-ads/SKILL.md)
-Generate on-brand static Meta ads from a brand website URL. This skill scrapes the site and Ad Library to produce high-converting ad concepts, headlines, and visuals.
+### static-ads
+Generate on-brand static Meta ads from a brand website URL. Scrapes the site and Ad Library, extracts style, finds messaging gaps, then produces 5 high-converting static ad concepts.
 
-### 📹 [UGC Video Planner](./ugc-video/SKILL.md)
-*Add a brief description here of what your UGC video skill does.*
+### ugc-video
+Turn a short script into a finished vertical UGC talking-head video ad. Research or generate the script if needed, produce natural voiceover, create a realistic avatar performance, and deliver a clean 9:16 MP4.
 
 ## Installation
 
-You can add these skills to your AI agent environment using the `skills` CLI:
-
+Install both skills:
 ```bash
-npx skills add SiliconLabAI/public-skills/static-ads
+npx skills add SiliconLabAI/public-skills
 ```
 
+Or install one at a time
+
 ```bash
-npx skills add SiliconLabAI/public-skills/ugc-video
+npx skills add SiliconLabAI/public-skills --skill static-ads
+npx skills add SiliconLabAI/public-skills --skill ugc-video
+
 ```
-
-How to use
-Once installed, simply invoke the skill by name when interacting with your agent:
-
-"Create some static ads for https://example.com"
-
-"Help me plan a UGC video for my new product"
